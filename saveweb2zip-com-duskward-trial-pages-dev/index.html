@@ -1,0 +1,156 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Duskward — A Cake-Baking Adventure</title>
+    <meta property="og:title" content="Duskward — A Cake-Baking Adventure">
+    <meta property="og:description" content="Duskward is a cozy adventure about collecting ingredients and baking the perfect cake. Gather flour, eggs, sugar, and more—then master the oven!">
+    <meta property="og:url" content="https://duskward-trial.pages.dev">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Duskward">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Duskward — A Cake-Baking Adventure">
+    <meta name="twitter:description" content="Duskward is a cozy adventure about collecting ingredients and baking the perfect cake. Gather flour, eggs, sugar, and more—then master the oven!">
+    <meta name="theme-color" content="#FFD700">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Pixelify+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    <script src="js/protection.js"></script>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>Duskward</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li class="nav-download-mobile">
+                    <a href="#cegid" class="download-btn" onclick="window.handleDownloadClick()">Download</a>
+                </li>
+            </ul>
+            <div class="nav-download-desktop">
+                <a href="https://www.dropbox.com/scl/fi/0ahlligqtivk5m27hyhxc/DuskWardsTrial.exe?rlkey=epiyxh1vzuw348ctizvqyoqvg&st=s1kdv6q5&dl=1" class="download-btn" onclick="window.handleDownloadClick()">PLAY NOW</a>
+            </div>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero" aria-label="Hero">
+            <div class="hero-bg" aria-hidden="true"></div>
+            <div class="hero-vignette" aria-hidden="true"></div>
+            <div class="hero-inner container">
+                <div class="hero-content">
+                    <h2 class="hero-title">Bake the Legend</h2>
+                    <p class="hero-tagline">Explore charming worlds, collect every ingredient you need, and assemble the
+                        ultimate cake—flour, eggs, sugar, and a little magic in the oven.</p>
+                    <a href="https://www.dropbox.com/scl/fi/0ahlligqtivk5m27hyhxc/DuskWardsTrial.exe?rlkey=epiyxh1vzuw348ctizvqyoqvg&st=s1kdv6q5&dl=1" class="cta-button" onclick="window.handleDownloadClick()">PLAY NOW</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <div class="container">
+                <h2 class="section-title">About Us</h2>
+                <div class="about-content">
+                    <div class="about-wrapper">
+                        <div class="about-text">
+                            <p>Duskward stars a curious baker on a quest for the perfect dessert. Hop through markets,
+                                forests, and kitchens to scoop up missing ingredients before the big festival.</p>
+                            <p>Each area hides playful challenges and secret shortcuts. Trade with friends, fill your
+                                pantry, preheat the oven, and prove you can frost the finest cake in the land.</p>
+                        </div>
+                        <div class="about-image">
+                            <img src="images/gameplay.png" alt="Duskward gameplay" id="gameplay-img">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="features-section">
+            <div class="container">
+                <h2 class="section-title">Features</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon icon-flour"></div>
+                        <h3>Stock Up on Flour</h3>
+                        <p>Search shelves, mills, and dusty cellars for premium flour—the foundation of every great
+                            sponge and buttercream.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon icon-eggs"></div>
+                        <h3>Crack the Egg Hunt</h3>
+                        <p>Track down fresh eggs hidden in coops, meadows, and morning markets before they roll away.
+                        </p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon icon-sugar"></div>
+                        <h3>Sweeten with Sugar</h3>
+                        <p>Collect crystal sugar and rare syrups to balance flavors and unlock richer frosting recipes.
+                        </p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon icon-oven"></div>
+                        <h3>Master the Oven</h3>
+                        <p>Time your bakes, watch the glow, and pull out golden layers—nail the oven minigame for a
+                            show-stopping finale.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="gallery-section">
+            <div class="container">
+                <h2 class="section-title">Gallery</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="images/screenshot1.png" alt="Duskward screenshot 1" class="gallery-img">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/screenshot2.png" alt="Duskward screenshot 2" class="gallery-img">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/screenshot3.png" alt="Duskward screenshot 3" class="gallery-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer style="background: #060606; padding: 2rem 0; border-top: 1px solid rgba(138, 43, 226, 0.3); margin-top: 2rem;">
+        <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto; padding: 0 2rem; flex-wrap: wrap; gap: 1rem;">
+
+            <div>
+                <h2 style="font-size: 1.5rem; background: linear-gradient(90deg, #FFD700, #FFA500); -webkit-background-clip: text; background-clip: text; color: transparent; margin-bottom: 0.3rem;">
+                    Duskward</h2>
+                <p style="color: rgba(255, 255, 255, 0.6); font-size: 0.8rem;">© 2026 Duskward Team. All rights
+                    reserved.</p>
+            </div>
+
+            <div style="display: flex; gap: 1.5rem; flex-wrap: wrap;">
+                <a href="privacy-policy.html" style="color: rgba(255, 255, 255, 0.7); text-decoration: none; font-size: 0.9rem; transition: color 0.3s ease;" onmouseover="this.style.color='#FFD700';" onmouseout="this.style.color='rgba(255, 255, 255, 0.7)';">Privacy</a>
+                <a href="terms-of-service.html" style="color: rgba(255, 255, 255, 0.7); text-decoration: none; font-size: 0.9rem; transition: color 0.3s ease;" onmouseover="this.style.color='#FFD700';" onmouseout="this.style.color='rgba(255, 255, 255, 0.7)';">Terms</a>
+                <a href="license-agreement.html" style="color: rgba(255, 255, 255, 0.7); text-decoration: none; font-size: 0.9rem; transition: color 0.3s ease;" onmouseover="this.style.color='#FFD700';" onmouseout="this.style.color='rgba(255, 255, 255, 0.7)';">License</a>
+                <a href="cookie-policy.html" style="color: rgba(255, 255, 255, 0.7); text-decoration: none; font-size: 0.9rem; transition: color 0.3s ease;" onmouseover="this.style.color='#FFD700';" onmouseout="this.style.color='rgba(255, 255, 255, 0.7)';">Cookies</a>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+
+
+</body></html>
